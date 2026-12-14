@@ -1,0 +1,5 @@
+name,email,phone,source,budget,company_size,website_minutes,emails_opened,stage
+Aarav Mehta,aarav@example.com,9811111111,LinkedIn,50000,20,25,6,Qualified
+Isha Nair,isha@example.com,9822222222,Instagram,10000,5,8,2,Contacted
+Karan Singh,karan@example.com,9833333333,Google Ads,250000,200,40,10,Won
+Meera Iyer,meera@example.com,9844444444,Event,5000,1,1,0,Lost
