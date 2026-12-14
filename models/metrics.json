@@ -1,0 +1,27 @@
+{
+  "best_model": "Logistic Regression",
+  "accuracies": {
+    "Logistic Regression": 0.75,
+    "Random Forest": 0.74
+  },
+  "importance": {
+    "source": 0.0637,
+    "budget": 0.0293,
+    "company_size": -0.001,
+    "website_minutes": 0.116,
+    "emails_opened": 0.0693
+  },
+  "confusion_matrix": [
+    [
+      107,
+      38
+    ],
+    [
+      37,
+      118
+    ]
+  ],
+  "train_rows": 1200,
+  "test_rows": 300,
+  "data_type": "synthetic"
+}
